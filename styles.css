@@ -1,62 +1,226 @@
-body {
+/* RESET */
+
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* BODY */
+
+body {
     min-height: 100vh;
 
     background: linear-gradient(
-    135deg,
-    #1e293b,
-    #334155);
+        135deg,
+        #1e293b,
+        #334155
+    );
 
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    font-family: 'Arial', sans-serif;
 }
-main{
+
+/* LAYOUT */
+
+main {
+    max-width: 90%;
     display: flex;
-    gap: 50px;
-    width: 1000px;
+    align-items: center;
+    gap: 60px;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes {
+    flex: 1;
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
 
 }
 
-button{
-    background-color: #1e293b;
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
+.informacoes h1 {
+    margin-bottom: 20px;
+}
+
+.informacoes h2 {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    color: #475569;
+}
+
+.informacoes ul {
+    list-style: none;
+}
+
+.informacoes li {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+/* PARQUÍMETRO */
+
+.parquimetro {
+    width: 420px;
+    height: 10%;
+}
+
+/* CRONÔMETRO */
+
+.cronometro {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
+}
+
+.cronometro h3 {
+    margin-bottom: 10px;
+    color: #64748b;
+}
+
+#tempo {
+    font-size: 4rem;
+    font-weight: bold;
+
+    color: #1e293b;
+}
+
+/* SALDO */
+
+.Saldo {
+    background: white;
+
+    margin-top: 20px;
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#saldo{
+    text-align: center;
+}
+
+#troco {
+    text-align: center;
+}
+
+#valorInserido {
+    height: 45px;
+
+    border: 2px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    padding: 10px;
+
     font-size: 1rem;
 }
-.display{
-    background-color: white;
+
+/* PLANOS */
+
+.planos {
+    background: white;
+
+    margin-top: 20px;
+
+    padding: 20px;
+
     border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.2);
 }
 
-.informacoes{
-    background-color: white;
-    padding: 20px;
-    border-radius: 20px;
+.planos h3 {
     text-align: center;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-    
+    margin-bottom: 20px;
 }
 
-.planos{
-    background-color: white;
-    padding: 20px;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-    width: 400px;
+.planos div {
+    background: #f8fafc;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    margin-bottom: 1px;
+
+    display: flex;
+    flex-direction: column;
+
 }
 
-#Tempo {
-    font-size: 3rem;
+.planos div:last-child {
+    margin-bottom: 0;
+}
+
+/* BOTÕES */
+
+button {
+    background: #1e293b;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 10px;
+
+    padding: 12px;
+
+    cursor: pointer;
+
+    font-size: 1rem;
+
+    transition: .3s;
+}
+
+button:hover {
+    background: #334155;
+
+    transform: translateY(-2px);
+}
+
+/* MENSAGEM */
+
+#mensagem {
+    text-align: center;
     font-weight: bold;
 }
-footer{
-    margin-top: 20px;
+
+/* FOOTER */
+
+footer {
+    margin-top: 25px;
+
     color: white;
-    font-size: 0.8rem;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 900px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    .parquimetro {
+        width: 100%;
+    }
 }

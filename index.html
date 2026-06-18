@@ -10,25 +10,30 @@
 <body>
     <main>
         <section class="informacoes">
-    <h1>Parquimetro</h1>
+    <h1>🅿️ Parquímetro Digital</h1>
     <h2>Bem vindo ao parquimetro digital, adicione saldo para comprar tempo!</h2>
     <ul>
-        <li>Insira creditos</li>
-        <li>Escolha o tempo desejado</li>
-        <li>Aproveite seu tempo de estacionamento</li>
-        <li>Limite de 120 minutos (2 horas)</li>
+        <li>✓ Insira creditos</li>
+        <li>✓ Escolha o tempo desejado</li>
+        <li>✓ Acompanhe o tempo restante</li>
+        <li>✓ Limite de 120 minutos</li>
     </ul>
         </section>
         <section class="parquimetro">
-            <section class="display">
-                <p id="Tempo">Tempo restante: 0 min</p>
-                <p id="Saldo">Saldo: R$ 0,00</p>
-                <label for="valorInserido">Valor a inserir: R$</label>
-                <input type="number" id="valorInserido" step="0.01" min="0">
-                <button onclick='parquimetro.inserirSaldo()'>Inserir Valor</button>
-                <p id="mensagem"></p>
-            </section>
+                <section class="cronometro">
+                <h3>Tempo restante</h3>
+                <p id="tempo">00:00:00</p>
+                </section>
+                    <section class="Saldo">
+                    <h3 id="saldo">Saldo: R$ 0,00</h3>
+                    <h3 id="troco">Troco: R$ 0,00</h3>
+                    <label for="valorInserido">Valor a inserir: R$</label>
+                    <input type="number" id="valorInserido" step="0.01" min="0">
+                    <button onclick='parquimetro.inserirSaldo()'>Inserir Valor</button>
+                    <p id="mensagem"></p>
+                    </section>
         <section class="planos">
+            <h3>Planos Disponíveis</h3>
         <div>
             <p>30 minutos = R$ 1,00</p>
             <button onclick='parquimetro.adicionarTempo(30)'>Adicionar 30 Minutos</button>  
